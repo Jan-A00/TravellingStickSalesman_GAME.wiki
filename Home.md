@@ -1,4 +1,4 @@
-Welcome to the TravellingStickSalesman_GAME wiki!
+Welcome to the Travelling Stick Salesman game wiki!
 
 - [[Setting and Story|Setting and Story]]
 - [[Aesthetics|Aesthetics]]
