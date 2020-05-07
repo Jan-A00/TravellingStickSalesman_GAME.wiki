@@ -1,1 +1,0 @@
-Photoshop export settings - file formats etc.
