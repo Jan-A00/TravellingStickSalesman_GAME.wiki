@@ -1,0 +1,1 @@
+Colour Palette examples for Travelling Stick Salesman
