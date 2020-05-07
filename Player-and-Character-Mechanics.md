@@ -1,3 +1,4 @@
 Player and Character Mechanics for Travelling Stick Salesman.
 
-Basic Player Controls.
+- How the player will interact with in-game assets.
+- Basic player movement and controls.
