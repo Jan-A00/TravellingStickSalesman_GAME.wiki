@@ -1,1 +1,1 @@
-Coding Standards
+The Coding Standards for Travelling Stick Salesman
