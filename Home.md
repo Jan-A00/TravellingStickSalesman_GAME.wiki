@@ -10,4 +10,4 @@ Welcome to the Travelling Stick Salesman game wiki!
 - [[Coding Standards|Coding Standards]]
 - [[Software and Export Settings|Software and Export Settings]]
 - [[Unity Checklist|Unity Checklist]]
-- [[Issue Template|Issue Template]]
+- [[Issue Tracking Template|Issue Tracking Template]]
