@@ -1,0 +1,1 @@
+Asset List for Travelling Stick Salesman.
