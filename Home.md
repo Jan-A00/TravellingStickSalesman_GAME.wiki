@@ -3,6 +3,7 @@ Welcome to the TravellingStickSalesman_GAME wiki!
 - [[Setting and Story|Setting and Story]]
 - [[Aesthetics|Aesthetics]]
 - [[Game Design|Game Design]]
+- [[Assets|Assets]]
 - [[Player and Character Mechanics|Player and Character Mechanics]]
 - [[Colour Palettes|Colour Palettes]]
 - [[Naming Standards|Naming Standards]]
