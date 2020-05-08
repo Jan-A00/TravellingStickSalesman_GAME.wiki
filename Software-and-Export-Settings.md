@@ -22,5 +22,5 @@
 ## Unity Settings ##
 
 - INSERT UNITY SETTING HERE PLZ
-The Software and Export Settings for Travelling Stick Salesman:
+
 
