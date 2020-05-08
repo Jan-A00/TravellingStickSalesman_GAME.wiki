@@ -4,5 +4,10 @@ The Backgrounds should reflect a diverse landscape, ranging from a tropical cove
 
 Background art should be similar to Zelda: Breath of the Wilds, or Studio Ghibli movies. More like an oil painting than a water colour painting. 
 
-![b6951ad34583f14bfc15d9e1049e9072](https://user-images.githubusercontent.com/60511080/81397385-ca472b00-9159-11ea-8f0e-0a45d6a686e1.jpg)
+![140c483b2207bda656df31289acbbca5](https://user-images.githubusercontent.com/60511080/81397675-5f4a2400-915a-11ea-8db2-08ad0ec162b0.jpg)
 
+![tumblr_n3fh1vIPfK1to44gko4_1280](https://user-images.githubusercontent.com/60511080/81397620-4a6d9080-915a-11ea-9f10-12d1c024ef5d.jpg)
+
+![586dd7a088c6e36199fb2798ede53fbb](https://user-images.githubusercontent.com/60511080/81397721-74bf4e00-915a-11ea-9292-7e9b2212369d.jpg)
+
+![7e4b30e20666c41349ea054425c4e703](https://user-images.githubusercontent.com/60511080/81397761-8bfe3b80-915a-11ea-86cb-40c33e6153ed.jpg)
