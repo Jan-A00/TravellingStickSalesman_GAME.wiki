@@ -10,7 +10,7 @@
 
 - 10x10, but someone remind me to check with Tech incase this need to be bigger or smaller or don't matter
 - export as PNG
-- **REMEMBER TO TURN THE BACKGOUND LAYER OFF SO IT EXPORTS AS A TRANSPARENT THING!!!**
+- **REMEMBER TO TURN THE BACKGROUND LAYER OFF SO IT EXPORTS AS A TRANSPARENT THING!!!**
 
 
 # Software Settings #
