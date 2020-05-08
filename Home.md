@@ -1,7 +1,8 @@
 Welcome to the Travelling Stick Salesman game wiki!
 
 - [[Setting and Story|Setting and Story]]
-- [[Aesthetics|Aesthetics]]
+- [[Aesthetics Locations and Puzzles|Aesthetics Locations and Puzzles]]
+- [[Aesthetics Characters|Aesthetics Characters]]
 - [[Game Design|Game Design]]
 - [[Assets|Assets]]
 - [[Player and Character Mechanics|Player and Character Mechanics]]
