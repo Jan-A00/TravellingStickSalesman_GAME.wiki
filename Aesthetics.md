@@ -1,4 +1,4 @@
-##The Landscape##
+## The Landscape ##
 
 The Landscape is the same as the Puzzle Screen. The Puzzles will be incorporated into the landscape/background, so it looks as if its part of the world.
 
@@ -14,7 +14,7 @@ Background art should be similar to Zelda: Breath of the Wilds, or Studio Ghibli
 
 ![7e4b30e20666c41349ea054425c4e703](https://user-images.githubusercontent.com/60511080/81397761-8bfe3b80-915a-11ea-86cb-40c33e6153ed.jpg)
 
-##Puzzle Integration##
+## Puzzle Integration ##
 
 The puzzle and puzzle UI should be seamlessly incorporated into the background, as it is part of the world and not an afterthought.
 
