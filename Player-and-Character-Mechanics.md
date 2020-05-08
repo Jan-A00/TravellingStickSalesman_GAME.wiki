@@ -1,4 +1,6 @@
-Player and Character Mechanics for Travelling Stick Salesman.
+- Travelling Stick Salesman is a simple point and click puzzle solving game
+- There is no Player Character movement. You simply click on the next location you want to go and you travel there instantly
 
-- How the player will interact with in-game assets.
-- Basic player movement and controls.
+- the game is viewed in the first person
+- You interact with the would by pointing a clicking and sometimes dragging on the puzzle ui
+- if you have to do anything other that point or click with the mouse, you are not playing Travelling Stick Salesman. You are playing another game.
