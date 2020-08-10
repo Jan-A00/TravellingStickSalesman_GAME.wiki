@@ -1,3 +1,9 @@
+Logo Style Guide
+
+- Font type, size etc. 
+- Examples of what it should look like.
+- Where to download it from. 
+
 Art Style Guide
 
 - Example style sheet/s for reference.
