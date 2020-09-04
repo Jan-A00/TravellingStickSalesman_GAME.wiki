@@ -1,4 +1,4 @@
-Naming Standards for Travelling Stick Salesman
+Naming Standards for The Wandering Stick Merchant
 ***
 The file naming convention is **[Camel Case](https://en.wikipedia.org/wiki/Camel_case)** with a **capitalized folder name** prefix.
 
@@ -12,7 +12,7 @@ The file naming convention is **[Camel Case](https://en.wikipedia.org/wiki/Camel
 - OVERWORLD_MapUIMatchingPearls_01
 - OVERWORLD_InventoryUIWonderStick_01
 - PUZZLE_MatchingPearlsCharacterConcept_03
-- PUZZLE_MatchngPearlsUIClamsClosed_01
+- PUZZLE_MatchingPearlsUIClamsClosed_01
 
 The numbers at the end of the file names are version control numbers. For the examples above, the file called “PUZZLE_MatchingPearlsCharacterConcept_03” is the third version of that file that is being used. All of the other files are in their first iterations (and may well stay as version 01’s if they don’t need to be changed at any stage). 
  
