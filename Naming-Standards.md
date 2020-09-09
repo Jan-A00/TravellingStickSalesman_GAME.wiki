@@ -1,22 +1,26 @@
-Naming Standards for The Wandering Stick Merchant
-***
-The file naming convention is **[Camel Case](https://en.wikipedia.org/wiki/Camel_case)** with a **capitalized folder name** prefix.
+# Naming Standards for The Wandering Stick Merchant
 
-**For example**
-- FOLDERNAME_FirstExampleFileName_01
-- FOLDERNAME_SecondExampleFileName_01
+The file naming convention is **[Camel Case](https://en.wikipedia.org/wiki/Camel_case)** with a **capitalized folder name** prefix for top level folders. 
+<br> Subfolder names **do not** need to be capitalized, however they should still follow Camel Case naming conventions.    
 
-**Some game specific examples**
+<ins>**Example File Names**</ins>
 
-- OVERWORLD_MapBackground_01
-- OVERWORLD_MapUIMatchingPearls_01
-- OVERWORLD_InventoryUIWonderStick_01
-- PUZZLE_MatchingPearlsCharacterConcept_03
-- PUZZLE_MatchingPearlsUIClamsClosed_01
+- FOLDERNAME_ExampleFileName_01
+  - **Real File Example:** MARKETING_CoverArtBanner_02.png
 
-The numbers at the end of the file names are version control numbers. For the examples above, the file called “PUZZLE_MatchingPearlsCharacterConcept_03” is the third version of that file that is being used. All of the other files are in their first iterations (and may well stay as version 01’s if they don’t need to be changed at any stage). 
+- FOLDERNAME_SubFolderName_ExampleFileName_01
+  - **Real File Example:** NARRATIVE_Scripts_StickShoppe_01.docx
+
+- FOLDERNAME_SubFolderName_SubSubFolderName_ExampleFileName_01
+  - **Real File Example:** AUDIO_PlaceholderDialogue_Genevieve_Dialogue01_01.m4a
+
+The numbers at the end of the file names are version control numbers. For example, a file called “AUDIO_PlaceholderDialogue_Genevieve_Dialogue01_03.m4a” is the third version of the file that is being used. All of the other files are in their first iterations (and may well stay as version 01’s if they don’t need to be changed at any stage). 
+
+<br> 
  
 If any files need to be dated in the file name, use the order YEAR-MONTH-DAY (i.e. [**ISO 8601**](https://en.wikipedia.org/wiki/ISO_8601)).
-<br><br>**For example**
+
+<ins>**Example File Names With Dates**</ins>
 - 2020-04-28_ FOLDERNAME_FirstExampleFileName_01
-- 2020-04-30_ FOLDERNAME_SecondExampleFileName_01
+- 2020-04-29_ FOLDERNAME_SubFolderName_SecondExampleFileName_01
+- 2020-04-30_ FOLDERNAME_SubFolderName_SubSubFolderName_ThirdExampleFileName_01
