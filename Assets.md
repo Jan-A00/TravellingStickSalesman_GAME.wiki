@@ -1,6 +1,6 @@
 # Asset List
 
-Assets needed for Travelling Stick Salesman.
+Assets needed for Wandering Stick Merchant.
 ***
 ## Main Screen/Title Page
 Buttons:
