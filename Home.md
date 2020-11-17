@@ -4,6 +4,7 @@ Welcome to the Travelling Stick Salesman game wiki!
 - [[Aesthetics Locations and Puzzles|Aesthetics Locations and Puzzles]]
 - [[Aesthetics Characters|Aesthetics Characters]]
 - [[Game Design|Game Design]]
+- [[Game Design Sticks and the Inventory Trade System|Game Design Sticks and the Inventory Trade System]]
 - [[Style Guides|Style Guides]]
 - [[Assets|Assets]]
 - [[Player and Character Mechanics|Player and Character Mechanics]]
