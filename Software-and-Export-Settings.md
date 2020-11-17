@@ -37,6 +37,9 @@ The reference list should include the level/stage in the game, the character nam
 ## Background Music ##
 - Background music files can be in either .mp3 or .ogg formats, but .ogg is preferred. 
 
+## Sound Effects ##
+- Sound effects files can be in either .mp3 or .ogg formats, but .ogg is preferred.
+
 # Software Settings #
 
 ## Code ##
