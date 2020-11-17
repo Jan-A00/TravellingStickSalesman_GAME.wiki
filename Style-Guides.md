@@ -1,11 +1,8 @@
 # Logo Style Guide
 
-- Font type, size etc. 
-- Examples of what it should look like.
-- Where to download it from. 
+![GRAPHICSPACKAGE_Logos](https://user-images.githubusercontent.com/60511080/99340543-2df9a000-28c3-11eb-8472-bd0581fa8c6a.jpg)
+![GRAPHICSPACKAGE_Font](https://user-images.githubusercontent.com/60511080/99340601-49fd4180-28c3-11eb-9b95-f3958d337bac.jpg)
 
 # Art Style Guide
 
-- Example style sheet/s for reference.
-- Colour palettes (if applicable/available - can be added later).
-- Any particular art/style rules/guidelines or technical specs that are relevant for the Art Team. 
+![GRAPHICSPACKAGE_CharacterDesign](https://user-images.githubusercontent.com/60511080/99340646-60a39880-28c3-11eb-9173-581f2f0c4a79.jpg)
