@@ -1,19 +1,19 @@
-##STICKS##
+## STICKS
 
 This world revolves around sticks, and anything and everything has the potential to be a stick, even if it isn't particularly stick-looking. These items are also referred to as a _verb_ stick or Stick of _Verb_ (ie: Fish-Catching Stick [fishing rob], or Stick of Cutting [knife]).
 
-###ONE TRUE STICKS###
+### ONE TRUE STICKS
 
 Each Character in the game has a **One True Stick**, a stick that will give the player a stick that had more "world value". These do not necessarily items that have real-world value, and is more of a sentimental/practical value. For example: The Kitsune Kaede at the Shrine's One True Stick is a Broom, which she will use to keep her shrine clean. In return, she will give you a fancy looking Katana, since (to her) it is of equal value (even though the sword, from the players perspective, has more monetary value).
 
 If a character is not given their one true Stick, they will still give you something.
 
-###STICKS OF WONDER###
+### STICKS OF WONDER
 **Currently not being implemented**
 
 Some Characters might have an option for you to trade with them a second time, or require you to actively search and return to them, or you might be able to find certain sticks just lying about. Certain sticks, while unassuming at first, will open the way to a secret location. These secret locations will have a secret puzzle which, when solved, will gift the player with a special Stick of Wonder, which might unlock something super special awesome... 
 
-##INVENTORY/TRADE SYSTEM##
+## INVENTORY/TRADE SYSTEM
 You start the game with 5 sticks. For the sake of sensemaking, label them 1,2,3,4, and 5 (or letters or numbers or fruit or emoji's I don't care.) Each one will correspond to the character in the game sequence, ie; Baz=1, Kaede=2 blah blah.
 
 In each location **INCLUDING THE TUTORIAL**, you should be able to:
